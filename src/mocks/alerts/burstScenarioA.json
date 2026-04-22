@@ -1,0 +1,47 @@
+[
+  {
+    "eventId": "EVT-2026-04-001",
+    "title": "High CPU utilization on primary sensor",
+    "source": "SensorNode-Alpha",
+    "priorityBand": "Critical",
+    "priorityScore": 95,
+    "status": "New",
+    "detectedAt": "2026-04-22T14:23:15Z"
+  },
+  {
+    "eventId": "EVT-2026-04-002",
+    "title": "Network latency spike detected",
+    "source": "NetworkGW-Beta",
+    "priorityBand": "Elevated",
+    "priorityScore": 72,
+    "status": "New",
+    "detectedAt": "2026-04-22T14:22:42Z"
+  },
+  {
+    "eventId": "EVT-2026-04-003",
+    "title": "Disk space warning on backup node",
+    "source": "StorageNode-Gamma",
+    "priorityBand": "Routine",
+    "priorityScore": 35,
+    "status": "New",
+    "detectedAt": "2026-04-22T14:20:18Z"
+  },
+  {
+    "eventId": "EVT-2026-04-004",
+    "title": "Temperature threshold approaching",
+    "source": "SensorNode-Delta",
+    "priorityBand": "Elevated",
+    "priorityScore": 68,
+    "status": "New",
+    "detectedAt": "2026-04-22T14:19:55Z"
+  },
+  {
+    "eventId": "EVT-2026-04-005",
+    "title": "Configuration drift detected",
+    "source": "ConfigMgr-Epsilon",
+    "priorityBand": "Routine",
+    "priorityScore": 28,
+    "status": "New",
+    "detectedAt": "2026-04-22T14:18:30Z"
+  }
+]
