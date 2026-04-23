@@ -9,7 +9,7 @@ interface AlertGridProps {
   onSelectAlert: (eventId: string) => void
   onAcknowledge: (eventId: string) => Promise<void>
 }
-
+// comment
 export function AlertGrid({
   alerts,
   selectedEventId,
